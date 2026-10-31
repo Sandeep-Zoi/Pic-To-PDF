@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix PicToPDF - Image to PDF Converter",
+  "description": "Convert PNG, JPEG, WebP, GIF, and SVG images to PDF with flexible page sizes, orientation, margins, filters, and drag-and-drop reordering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
